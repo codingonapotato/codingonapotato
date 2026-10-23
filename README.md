@@ -16,7 +16,20 @@ Here are some ideas to get you started:
 # Welcome to my GitHub Profile!
 
 ## 😁 About Me:
-🎓 I am a new grad from UBC seeking my next opportunity!
+I am a new grad from UBC with 20 months of co-op experience developing enterprise software solutions at NETGEAR and SAP. Throughout my degree and time in industry, I’ve learned that being a great software engineer takes more than writing clean code. Some of the most valuable lessons I’ve carried with me include:
+
+1. Everything in software engineering is a trade-off decision
+    - There’s no such thing as a “perfect” solution. Good software is built on a series of thoughtful trade-off decisions based on functional and performance requirements
+1. Think beyond the code
+    - Reason about systems at the appropriate technical level
+1. Understand the user’s real use case 
+    - Good software is more than crossing-off items from a list of client requirements. Delivering true value requires understanding the “why” behind them
+4. Software is not developed in a vacuum
+    - Nobody knows everything. The best software is built by teams with a collaborative and growth-driven culture.
+
+Self improvement and integrity are a core part of my identity. I make it a rule to never make the same mistake twice and I prioritize doing the right thing. On the job, I am also known for my positive energy, ability to learn quickly, curiosity, passion, and problem solving skills. I take pride in taking ownership of features/workflows on projects.
+
+In my free time, you can usually find me on the badminton court, trying out a new recipe in the kitchen, or strumming away on my acoustic guitar
 
 ## 💻 Technical Skills:
 Languages: Java, TypeScript, JavaScript, Python, C, C++, HTML/CSS, SQL, Bash, R
