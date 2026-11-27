@@ -47,7 +47,7 @@ Developer Tools: Git, Maven, GitHub Copilot, Postman, Wireshark, Ghidra, WSL, GD
 ## 🏅 Completed Projects:
 
 ### 🫂 [Pullup](https://github.com/codingonapotato/pullup):
-- I am a full-stack developer on a 5 person team working to bring the web platform "Pullup" to life. The mission of this project is to create a minimize friction that goes into event creation/planning by friends for friends!
+- Web platform for private event sharing that makes it easier to share events between friends and simplify inconveniences like getting photos from everyone after an event. I owned the shared album feature end-to-end as a full-stack developer working on a team of 5.
 
 ### [Event Planning Platform](https://github.com/codingonapotato/event-planner)
 - Course project where 2 other students and I created a React web-app that aimed to provide a platform that simplifies the logistics of event planning for stakeholders through an intuitive and responsive UI and carefully designed backend + SQL database.
