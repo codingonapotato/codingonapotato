@@ -42,7 +42,7 @@ Developer Tools: Git, Maven, GitHub Copilot, Postman, Wireshark, Ghidra, WSL, GD
 
 ## 🌱 Projects in Development:
 ### 💻 [Illuminactivity](https://github.com/codingonapotato/illuminactivity):
-- This is a personal project where I am building a Java application to automate time tracking for applications of a user's choice to keep the user informed on their usage habits.
+- Automated desktop time-tracker that helps you learn about your personal computer usage habits for apps (or categories of apps) that you care about through AI-powered insights
   
 ## 🏅 Completed Projects:
 
